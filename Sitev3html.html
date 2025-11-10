@@ -1,0 +1,193 @@
+<!DOCTYPE html> 
+<!-- Indica que o documento usa HTML5 -->
+<html lang="pt-BR">
+<!-- Define que o idioma da página é português do Brasil -->
+<head>
+  <meta charset="UTF-8">
+  <!-- Define o padrão de caracteres (UTF-8 permite acentuação) -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Faz o site ser responsivo (ajusta em celulares e tablets) -->
+
+  <title>Página Principal</title>
+  <!-- Título que aparece na aba do navegador -->
+
+  <style>
+    /* --- CONFIGURAÇÕES GERAIS --- */
+    * {
+      margin: 0; /* Remove margens padrão dos elementos */
+      padding: 0; /* Remove o espaçamento interno padrão */
+      box-sizing: border-box; /* Inclui a borda e o padding no tamanho total do elemento */
+
+       
+
+    }
+
+    body {
+      font-family: "Poppins", Arial, sans-serif; /* Define a fonte usada no site */
+      background: linear-gradient(180deg, #e9eef7, #ffffff); /* Cria um degradê de fundo suave */
+      color: #333; /* Define a cor padrão do texto */
+      display: flex; /* Usa o modelo flexbox para organizar elementos */
+      flex-direction: column; /* Organiza os itens verticalmente */
+      align-items: center; /* Centraliza o conteúdo na horizontal */
+      min-height: 100vh; /* Garante que a altura mínima seja a da tela inteira */
+    }
+
+    /* --- CABEÇALHO --- */
+    header {
+      width: 100%; /* O cabeçalho ocupa toda a largura da tela */
+      background-color: #5900ff; /* Cor de Sua escolha */
+      color: white; /* Texto branco */
+      padding: 20px; /* Espaçamento interno */
+      text-align: center; /* Centraliza o texto */
+      font-size: 26px; /* Tamanho do texto */
+      font-weight: bold; /* Deixa o texto em negrito */
+      position: relative; /* Permite posicionar elementos dentro dele (como o botão) */
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2); /* Sombra abaixo do cabeçalho */
+    }
+
+    /* --- BOTÃO NO CABEÇALHO --- */
+    header a.botao {
+      position: absolute; /* Permite posicionar o botão dentro do header */
+      right: 20px; /* Distância da direita */
+      top: 15px; /* Distância do topo */
+      background-color: #af1852; /* Cor de sua escolha para o botão */
+      color: white; /* Texto branco */
+      padding: 10px 20px; /* Espaçamento interno (vertical e horizontal) */
+      border-radius: 10px; /* Bordas arredondadas */
+      text-decoration: none; /* Remove o sublinhado do link */
+      font-weight: bold; /* Texto em negrito */
+      transition: 0.3s; /* Suaviza o efeito quando o mouse passa */
+    }
+
+    /* --- EFEITO AO PASSAR O MOUSE NO BOTÃO --- */
+    header a.botao:hover {
+      background-color: #af1852; /* Muda a cor quando o mouse passa */
+      transform: scale(1.05); /* Aumenta levemente o botão */
+    }
+
+    /* --- CONTAINER PRINCIPAL --- */
+    .container {
+      display: flex; /* Usa flexbox para alinhar imagem e links lado a lado */
+      justify-content: center; /* Centraliza o conteúdo na horizontal */
+      align-items: center; /* Centraliza na vertical */
+      gap: 40px; /* Espaço entre a imagem e os links */
+      flex-wrap: wrap; /* Permite quebrar linha se a tela for pequena */
+      padding: 40px 20px; /* Espaçamento interno */
+      animation: fadeIn 1s ease; /* Animação de entrada suave */
+    
+    }
+
+    /* --- ANIMAÇÃO FADE IN --- */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); } /* Começa invisível e um pouco abaixo */
+      to { opacity: 1; transform: translateY(0); } /* Termina visível na posição normal */
+    }
+
+    /* --- BLOCO DA IMAGEM --- */
+    .imagem {
+      background-color: #1b1a1a; /* Fundo da cor de sua escolha */
+      border-radius: 30px; /* Bordas arredondadas */
+      padding: 15px; /* Espaçamento interno */
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra leve */
+    }
+
+    /* --- IMAGEM PRINCIPAL --- */
+    .imagem img {
+      width: 350px; /* Largura da imagem */
+      height: 350px; /* Altura da imagem */
+      border-radius: 50%; /* Torna a imagem circular */
+      objecidtht-fit: cover; /* Mantém o enquadramento correto da imagem */
+     
+    }
+
+    /* --- BLOCO DOS LINKS --- */
+    .links {
+      display: flex; /* Usa flexbox */
+      flex-direction: column; /* Organiza os links um embaixo do outro */
+      gap: 15px; /* Espaço entre os links */
+      min-width: 220px; /* Largura mínima da coluna de links */
+    }
+
+    /* --- ESTILO DOS LINKS --- */
+    .link {
+      background-color: #0b1e8b; /* Fundo Da sua Escolha */
+      color: white; /* Texto branco */
+      text-decoration: none; /* Remove sublinhado */
+      width: 700px;
+      height: 60px;
+      padding: 15px; /* Espaçamento interno */
+      border-radius: 10px; /* Bordas arredondadas */
+      font-weight: bold; /* Texto em negrito */
+      transition: 0.3s; /* Suaviza o efeito ao passar o mouse */
+      text-align: center; /* Centraliza o texto */
+    }
+
+    /* --- EFEITO AO PASSAR O MOUSE NOS LINKS --- */
+    .link:hover {
+      background-color: #00106b; /* Muda o tom da cor de sua escolha */
+      transform: scale(1.05); /* Faz o link "crescer" levemente */
+    }
+
+    /* --- RODAPÉ --- */
+    footer {
+      background-color: rgb(0, 0, 0); /* Fundo da cor de sua escolha*/
+      color: white; /* Texto branco */
+      padding: 15px; /* Espaçamento interno */
+      font-weight: bold; /* Texto em negrito */
+      border-radius: 10px; /* Bordas arredondadas */
+      width: 90%; /* Ocupa 90% da largura da tela */
+      text-align: center; /* Centraliza o texto */
+      margin-bottom: 20px; /* Espaço abaixo do rodapé */
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2); /* Sombra leve */
+    }
+
+    /* --- RESPONSIVIDADE (para celular) --- */
+    @media (max-width: 600px) {
+      header {
+        font-size: 22px; /* Diminui o tamanho do texto do cabeçalho */
+      }
+      .container {
+        flex-direction: column; /* Coloca imagem e links em coluna */
+        align-items: center; /* Centraliza tudo */
+      }
+      .imagem img {
+        width:160px; /* Diminui a imagem */
+        height: 160px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+      Filmes Em Cartaz
+    <!-- Botão que leva para outra página -->
+    <a href="botao.html" class="botao">Login</a>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="container">
+    <!-- BLOCO DA IMAGEM -->
+    <div class="imagem">
+      <!-- Imagem do tema do site -->
+      <img src=https://i.redd.it/00svldarx52f1.jpeg lt="Imagem">
+    </div>
+
+    <!-- BLOCO DOS LINKS -->
+    <div class="links">
+      <a href="C:\Meu site\Terceira versao\Pagina 1.html" class="link">Clube De Compras Dallas</a>
+      <a href="C:\Meu site\Terceira versao\Pagina 2.html" class="link">O Poderoso Chefão</a>
+      <a href="C:\Meu site\Terceira versao\Pagina 3.html" class="link">Como Perder Um Homem Em 10 Dias</a>
+    </div>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer>
+    João Emanuel © 2025
+  </footer>
+
+</body>
+</html
